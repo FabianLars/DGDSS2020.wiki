@@ -1,7 +1,7 @@
 # Environment
 * Grundsätzlich alles in Höhlensetting, in späteren Ebenen muss es nicht mehr auch nur ansatzweise "realistisch" sein
 * Closed world
-* Diverse Raumtypen:
+* Diverse Raumtypen (Genaueres in Level Design):
   * Einfache/Leere Räume
   * Folterkammer
   * Gefängnis
