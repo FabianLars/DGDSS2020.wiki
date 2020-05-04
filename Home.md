@@ -13,7 +13,7 @@ Top-Down
 Single-player
 
 # Grundidee
-Der Charakter wurde entführt und in einer Höhle eingesperrt. Der Spieler muss sich um zu überleben nun durch alle "Etagen" des Dungeons kämpfen und den Anführer der Entführer besiegen. Dafür muss entweder der Charakter auf dem Weg entweder sehr stark werden (OP) oder der Spieler muss gut genug sein die Herausforderung mit einem zu schwachen Charakter zu schaffen.
+Der Charakter wurde entführt und in einer Höhle eingesperrt. Der Spieler muss sich um zu überleben nun durch alle "Etagen" des Dungeons kämpfen und den Anführer der Entführer besiegen. Dafür muss entweder der Charakter auf dem Weg entweder sehr stark werden (OP) oder der Spieler muss gut genug sein die Herausforderung mit einem zu schwachen Charakter zu schaffen. Die Gegner werden nicht nur menschlicher Natur sein...
 
 # Ziel:
 Überleben und Sieg gegen Endboss.
