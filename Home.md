@@ -1,7 +1,7 @@
 Hinweis: Dieses Wiki dient als GDD/TDD und wird während der eigentlichen Entwicklung des Spiels nicht mehr groß bearbeitet. Neue Ideen usw. wandern dann direkt ins Projektboard oder fließen direkt in die Arbeit ein.
 
 # Spieltitel
-Codename: CaveCrawler (richtiger Name kommt bestimmt noch)
+Lumifades Rogues (oderso)
 
 # Genre
 Roguelite (Roguelike-like)
@@ -20,4 +20,4 @@ Um dies zu schaffen, muss entweder der Charakter auf dem Weg sehr stark werden (
 Überleben und Sieg gegen Endboss.
 
 # Thema des Spiels
-Überleben evtl. mit Horrorelementen in einer Höhle
+Überleben evtl. mit Horrorelementen in einer Höhle. Das Spiel orientiert sich stark an The Binding Of Isaac!
